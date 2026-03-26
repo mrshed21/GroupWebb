@@ -1,0 +1,26 @@
+{
+  "version": 2,
+  "builds": [
+    {
+<<<<<<< HEAD
+      "src": "src/server.js",
+=======
+      "src": "src/app.js",
+>>>>>>> 8549acbd8f9de9850965c0a58d2330a41957cab4
+      "use": "@vercel/node"
+    }
+  ],
+  "routes": [
+    {
+      "src": "/(.*)",
+<<<<<<< HEAD
+      "dest": "/src/server.js"
+    }
+  ]
+}
+=======
+      "dest": "src/app.js"
+    }
+  ]
+}
+>>>>>>> 8549acbd8f9de9850965c0a58d2330a41957cab4
